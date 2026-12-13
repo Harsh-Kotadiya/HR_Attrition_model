@@ -152,16 +152,3 @@ if submitted:
             "'No', 'Travel_Rarely', 'Male' and 'Married'. Also make sure dropdown "
             "category names exactly match the values used during training."
         )
-
-with st.expander("Model and input information"):
-    st.write("Input columns sent to the model:")
-    st.code(
-        "['Age', 'MonthlyIncome', 'OverTime', 'BusinessTravel', 'Gender', 'MaritalStatus']"
-    )
-    st.write("Loaded object type:")
-    st.code(f"{type(model).__module__}.{type(model).__name__}")
-    st.write(
-        "For automatic categorical encoding, HR_model.pkl should contain the "
-        "complete scikit-learn Pipeline, including the ColumnTransformer/encoder "
-        "and the final estimator."
-    )
